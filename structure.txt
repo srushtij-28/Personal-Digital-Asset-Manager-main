@@ -1,0 +1,31 @@
+Project type: Python CLI application
+Storage: JSON files
+Python version: Python 3.10+
+Dependencies: None
+
+Features:
+Add digital assets.
+Generate unique asset IDs.
+Store asset name, type, provider, purchase date, and expiry date.
+Record purchase costs.
+View all digital assets.
+Search assets by name or provider.
+Filter assets by type.
+Track active, expired, and expiring-soon assets.
+Update asset details and status.
+Delete asset records.
+Generate asset summaries.
+
+1. Folder structure:
+Personal_Digital_Asset_Manager/
+│
+├── main.py
+├── asset_manager.py
+├── storage.py
+├── reports.py
+├── requirements.txt
+├── .gitignore
+├── README.md
+│
+└── data/
+    └── assets.json
